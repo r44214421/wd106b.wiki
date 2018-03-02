@@ -7,7 +7,7 @@
 </head>
 <body>
 <p>Ｈello!!</p>
-<h５>我的連結：</h５>
+<h５>歡迎收尋：</h５>
 <a href="https://www.youtube.com/?gl=TW&hl=zh-tw">youtube</a>
 
 </body>
