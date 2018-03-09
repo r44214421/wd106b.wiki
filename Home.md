@@ -1,5 +1,5 @@
 ```
-markdown語法：
+＊markdown語法：
 [youtube](網址) //youtube連結
 ![Alt text](網址)//顯示此網址照片
 
@@ -17,7 +17,7 @@ git fetch upstream
 git pull upstream master
 (更新)
 
-＊網頁設計大概架構
+＊網頁設計大概架構：
 <!DOCTYPE html> //html類型
 <html>
 <head>
