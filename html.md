@@ -12,6 +12,26 @@
 
 </body>
 </html>
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>履歷</title>
+</head>
+	
+<body>
+<img src="https://pbs.twimg.com/profile_images/947572896397791232/4RYUjo7__400x400.jpg" alt="rock" width="240" height="228">
+<pre>
+<h2>黃琇緯</h2>
+性別 女 <br>
+就讀學校 金門大學食品科學系 <br>
+E-mail <a href="https://mail.google.com/mail/u/0/?hl=zh-TW#inbox"> q0956255711@gmail.com</a><br>
+Facebook <a href="https://www.facebook.com/profile.php?id=100000464744563">黃琇緯</a><br>
+	
+</pre>	
+</body>
+</html>
 ```
 ## Form
 [youtube](https://www.youtube.com/?gl=TW&hl=zh-tw)
