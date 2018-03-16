@@ -29,6 +29,8 @@ git pull upstream master
 </body>
 </html>
 
-§標籤盡量用小寫
+*標籤盡量用小寫
+
+*架站使用RawGit
 ```
 
