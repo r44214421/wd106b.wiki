@@ -32,5 +32,7 @@ git pull upstream master
 *標籤盡量用小寫
 
 *架站使用RawGit
+
+*CSS寫在另一地方比較好
 ```
 
