@@ -51,7 +51,7 @@ table, td, th {
 
 body
 {
-	background-color:#e0ffff;
+	background-color:#cceeff;
 }
 h1
 {
